@@ -1,0 +1,19 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Runtime BLE bridge & transfer scratch files
+bridge.log
+snapshot.json
+cmd.json
+resp.json
+*.part
+*.log
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
